@@ -1,10 +1,10 @@
-@import url('https://fonts.googleapis.com/css2?family=Gaegu:wght@700&family=Jua&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@500;700;900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
 :root {
   --ink:#392e25; --muted:#66543d; --cream:#fff2d1; --paper:#fff9e9;
   --line:#68503a; --green:#78a84c; --green-dark:#3f632e; --gold:#f5cd63;
-  --red:#d96250; --sky:#b4dff2; --shadow:#44392c; --pixel:'Gaegu','Jua','Malgun Gothic',sans-serif;
-  --number:'Press Start 2P','Jua','Malgun Gothic',monospace;
+  --red:#d96250; --sky:#b4dff2; --shadow:#44392c; --pixel:'Noto Sans KR','Malgun Gothic',system-ui,sans-serif;
+  --number:'Noto Sans KR','Malgun Gothic',system-ui,sans-serif; --retro:'Press Start 2P',monospace;
 }
 *{box-sizing:border-box} html,body{margin:0;min-height:100%;} body{font-family:var(--pixel);color:var(--ink);font-size:16px;line-height:1.65;background:#abd7eb url('images/background.png') center bottom/cover fixed no-repeat;min-height:100dvh;}
 button,input,select{font:inherit;color:inherit} button,a,input{ -webkit-tap-highlight-color:transparent;} button,a{touch-action:manipulation} button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:4px solid #2263a1;outline-offset:4px} button{cursor:pointer} a{color:inherit} h1,h2,h3,p{margin:0} img{max-width:100%;image-rendering:pixelated} .hidden,[hidden]{display:none!important} .muted{color:var(--muted)} .num{font-family:var(--number);font-variant-numeric:tabular-nums;line-height:1.6} .row{display:flex;align-items:center;gap:12px;flex-wrap:wrap} .between{justify-content:space-between} .stack{display:grid;gap:16px} .center{text-align:center} .teacher-shell{max-width:1440px;margin:auto;padding:28px 24px 48px} .student-shell{max-width:700px;margin:auto;padding:14px 12px 30px} .panel{background:var(--paper);border:4px solid var(--line);box-shadow:inset 0 0 0 3px #e6d4aa,5px 6px 0 #44392c55;padding:22px;position:relative} .panel h2{font-size:24px;line-height:1.4;margin-bottom:12px} .eyebrow{font-family:var(--number);font-size:9px;line-height:2;letter-spacing:1px;color:#775c3d} .pixel-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-align:center;min-height:50px;padding:12px 20px;border:3px solid var(--line);box-shadow:inset 0 4px #ffffff50,inset 0 -4px #00000020,0 5px 0 var(--shadow);font-weight:700;text-decoration:none;background:#f5dfae;transition:transform .1s,filter .15s;line-height:1.5} .pixel-btn:hover:not(:disabled){filter:brightness(1.05)} .pixel-btn:active:not(:disabled){transform:translateY(4px);box-shadow:inset 0 3px #ffffff40,0 1px 0 var(--shadow)} .pixel-btn:disabled{cursor:not-allowed;opacity:.5;box-shadow:none} .btn-green{background:#75a648;border-color:#3f632e;color:#fff;text-shadow:1px 2px #355626} .btn-gold{background:var(--gold);border-color:#886129;color:#50381b} .btn-red{background:#d96350;border-color:#823d32;color:#fff} .btn-cream{background:#fff4d7} .chip{border:2px solid #9d825d;background:#fff8e7;padding:8px 14px;font-weight:700;min-height:44px} .chip.on,.chip[aria-pressed=true]{background:#c9e3a5;border-color:#4f7935;color:#345529} .field{width:100%;min-height:52px;border:3px solid #9b815f;background:white;padding:10px 12px;font-size:20px;outline-offset:2px} .label{display:block;font-weight:700;margin-bottom:5px} .pill{display:inline-block;padding:5px 10px;background:#ebdfbb;border:2px solid #af9368;font-size:13px} .grid{display:grid;gap:12px} .grid-2{grid-template-columns:repeat(2,minmax(0,1fr))} .grid-3{grid-template-columns:repeat(3,minmax(0,1fr))} .stat{padding:12px 8px;background:#fff7e0;border:2px solid #ab8b62;text-align:center} .stat strong{display:block;font-family:var(--number);font-size:clamp(11px,2.5vw,19px);margin-top:6px;color:#42672f;line-height:1.6} .progress{height:16px;background:#d9c8a1;border:2px solid #72583b;overflow:hidden} .progress>i{display:block;height:100%;background:#7cae4f;transition:width .2s linear;box-shadow:inset 0 3px #ffffff45} .avatar{display:inline-grid;place-items:center;width:44px;height:44px;flex:none;background:#e0eec3;border:2px solid #668343;overflow:hidden}.avatar img{width:100%;height:100%;object-fit:contain}.avatar-pick{background:#fff7e0;border:3px solid #a58762;padding:6px;min-height:54px}.avatar-pick.on{background:#cae5a7;border-color:#4b7732}
@@ -16,7 +16,7 @@ button,input,select{font:inherit;color:inherit} button,a,input{ -webkit-tap-high
 @media(max-width:700px){.teacher-shell{padding:16px 12px 32px}.lobby-grid{grid-template-columns:1fr}.panel{padding:15px}.race-row{grid-template-columns:26px minmax(55px,90px) minmax(45px,1fr) 60px;font-size:13px}.home-page{justify-content:flex-start;padding-top:24px}.grid-3{gap:6px}.stat{padding:8px 4px}.stat strong{font-size:12px}.question-card{padding:9px}.arena{min-height:320px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 
-/* Typography update: bold, handwritten Korean; pixel-style numeric UI. */
+/* Bold, readable Korean and numeric typography. Pixel artwork remains unchanged. */
 body{font-size:20px;font-weight:700;line-height:1.45}
 .home-title h1{font-family:var(--pixel);font-size:clamp(46px,11vw,76px);font-weight:700;letter-spacing:-2px;line-height:1.12;-webkit-text-stroke:.65px currentColor}
 .subtitle{font-size:clamp(19px,5vw,25px)}
@@ -30,3 +30,19 @@ body{font-size:20px;font-weight:700;line-height:1.45}
 .pill,.conn{font-size:17px}
 .toast{font-size:21px}
 @media(max-width:700px){.race-row{font-size:17px}.home-link{font-size:30px}.panel h2{font-size:26px}}
+
+/* Readability update across all three pages */
+body{font-weight:700;font-size:18px;line-height:1.45;word-break:keep-all;overflow-wrap:break-word}
+h1,h2,h3,.pixel-btn,.chip,.label,.num,.stat strong,.question-text,.mole-number,.gain,.room-code{font-weight:900}
+.home-title h1{font-size:clamp(40px,9vw,64px);letter-spacing:-.055em;-webkit-text-stroke:0;font-weight:900}
+.home-link{font-size:28px}.home-link>span{-webkit-text-stroke:0}.home-link small{font-size:16px;font-weight:700}
+.home-tip,.subtitle{font-size:clamp(15px,3.5vw,19px)}
+.eyebrow,.home-footer{font-family:var(--retro)}
+.stat strong{font-size:clamp(18px,3vw,26px);font-weight:900;line-height:1.25}
+.teacher-shell .mast h1,.student-shell .mast h1{font-weight:900;-webkit-text-stroke:0}
+.teacher-shell .race-item .score{font-size:18px;font-weight:900}
+.teacher-shell .race-item .rank{font-size:18px;font-weight:900}
+.teacher-shell .hard-row .num{font-size:18px}
+.teacher-shell .stat strong{font-size:24px}
+.teacher-shell .player-tile{font-size:19px}
+@media(max-width:900px){.teacher-shell .race-item .score,.teacher-shell .race-item .rank{font-size:14px}.teacher-shell .stat strong{font-size:20px}}
